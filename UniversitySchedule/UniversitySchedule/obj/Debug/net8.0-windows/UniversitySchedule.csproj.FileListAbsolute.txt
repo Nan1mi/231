@@ -1,0 +1,4 @@
+C:\Users\malyt\Desktop\UniversitySchedule\UniversitySchedule\UniversitySchedule\obj\Debug\net8.0-windows\UniversitySchedule.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\malyt\Desktop\UniversitySchedule\UniversitySchedule\UniversitySchedule\obj\Debug\net8.0-windows\UniversitySchedule.AssemblyInfoInputs.cache
+C:\Users\malyt\Desktop\UniversitySchedule\UniversitySchedule\UniversitySchedule\obj\Debug\net8.0-windows\UniversitySchedule.AssemblyInfo.cs
+C:\Users\malyt\Desktop\UniversitySchedule\UniversitySchedule\UniversitySchedule\obj\Debug\net8.0-windows\UniversitySchedule.csproj.CoreCompileInputs.cache
